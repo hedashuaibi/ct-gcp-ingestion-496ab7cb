@@ -887,9 +887,9 @@ sanic-routing==22.3.0 \
     --hash=sha256:8282fc05659ff2cebbffa4fb69697601fc9d653c34e0b5bdeed04a832e793fb9 \
     --hash=sha256:fde5a7d4079794b585b9a2904accd0de5a70abf27c82d2658b40c551ef44f703
     # via sanic
-sanic-testing==22.6.0 \
-    --hash=sha256:8f006d2332106539cd6f3da8a5c0d1f31472261f3293e43e2c9bbad605e72c5b \
-    --hash=sha256:d84303e83066de7f18e8c3a0cd04512ba1517dbc31123f14e8aec318b22c008c
+sanic-testing==24.6.0 \
+    --hash=sha256:7591ce537e2a651efb6dc01b458e7e4ea5347f6d91438676774c6f505a124731 \
+    --hash=sha256:b1027184735e88230891aa0461fff84093abfa3bff0f4d29c0f78f42e59efada
     # via -r requirements.in
 six==1.15.0 \
     --hash=sha256:30639c035cdb23534cd4aa2dd52c3bf48f06e5f4a941509c8bafd8ce11080259 \
