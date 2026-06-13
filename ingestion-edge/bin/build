@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+. "$(dirname "$0")"/include/common.sh
+
+if ${VENV:-true}; then python3.10 -m venv "$VENV_DIR"; source "$VENV_ACTIVATE"; fi
+
+python3.10 -m pip install --no-cache-dir --no-deps -r requirements.txt

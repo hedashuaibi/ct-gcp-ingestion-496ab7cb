@@ -1,0 +1,41 @@
+version: 2
+updates:
+- package-ecosystem: maven
+  directory: /
+  ignore:
+  - dependency-name: com.google.cloud:libraries-bom
+  - dependency-name: com.fasterxml.jackson:jackson-bom
+  - dependency-name: org.apache.avro:avro
+  - dependency-name: org.springframework:spring-core
+    # Spring 6 requires Java 17
+    versions: [">=6.0.0"]
+  - dependency-name: org.apache.logging.log4j:log4j-bom
+    # Log4j 2.2+ requires Junit5, otherwise ingestion-sink build fails
+    versions: [">=2.2.0"]
+  - dependency-name: org.apache.logging.log4j:log4j-core
+    # Log4j 2.2+ requires Junit5, otherwise ingestion-sink build fails
+    versions: [ ">=2.2.0" ]
+  - dependency-name: com.squareup.okhttp3:*
+    # OkHttp 5.x uses Kotlin Multiplatform and requires artifact changes (okhttp -> okhttp-jvm)
+    versions: [">=5.0.0"]
+  schedule:
+    interval: daily
+  labels:
+  - dependencies
+  - java
+- package-ecosystem: maven
+  directory: /ingestion-sink
+  allow:
+  - dependency-name: com.google.cloud:libraries-bom
+  schedule:
+    interval: daily
+  labels:
+  - dependencies
+  - java
+- package-ecosystem: pip
+  directory: /ingestion-edge
+  schedule:
+    interval: daily
+  labels:
+  - dependencies
+  - python
